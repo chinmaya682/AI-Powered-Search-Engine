@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Search Engine</title>
+</head>
+<body>
+
+    <h1>AI Search Engine</h1>
+
+    <form method="POST">
+        <input type="text" name="query" placeholder="Search...">
+        <button type="submit">Search</button>
+    </form>
+
+    <h2>Results</h2>
+
+    {% for score, title in results %}
+        <p>
+            <strong>{{ title }}</strong>
+            (Score: {{ score }})
+        </p>
+    {% endfor %}
+
+</body>
+</html>
